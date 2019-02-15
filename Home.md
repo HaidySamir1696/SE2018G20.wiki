@@ -7,21 +7,21 @@ Startups  on  the  cloud  is  a  website  which  can  be  considered  as  the  l
 
 
 Links :
-Srs: https://github.com/HaidySamir1696/SE2018G20/blob/master/SRS_FinalVersion.docx
-Brd:
+1. Srs: https://github.com/HaidySamir1696/SE2018G20/blob/master/SRS_FinalVersion.docx
+2. Brd:
 https://github.com/HaidySamir1696/SE2018G20/blob/master/BRD_Edited_Final_ONE.docx
 
-Our Website :
+3. Our Website :
 http://group20.epizy.com
 Team names :
-اسراء محسن صلاح على عثمان
-ريهام اشرف السيد على شومان
-ريتا ايهاب موريس عبد القدوس النمير
-سلمى هشام صلاح عبد الحليم
-منة الله محمد احمد عبد الرحيم
+* اسراء محسن صلاح على عثمان
+* ريهام اشرف السيد على شومان
+* ريتا ايهاب موريس عبد القدوس النمير
+* سلمى هشام صلاح عبد الحليم
+* منة الله محمد احمد عبد الرحيم
 
-منة الله حسين على مصطفى
-هايدي سمير السيد عفيفى
-مني محمود عبدالحافظ عبد الفتاح
-نور الهدى اشرف محمد ثابت احمد
-منة الله ايمن محمد طلبه السيد
+* منة الله حسين على مصطفى
+* هايدي سمير السيد عفيفى
+* مني محمود عبدالحافظ عبد الفتاح
+* نور الهدى اشرف محمد ثابت احمد
+* منة الله ايمن محمد طلبه السيد
