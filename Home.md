@@ -25,3 +25,10 @@ Team names :
 * مني محمود عبدالحافظ عبد الفتاح
 * نور الهدى اشرف محمد ثابت احمد
 * منة الله ايمن محمد طلبه السيد
+ * to log in preview website here is a customer username & password:
+*  username: habiba
+*  password:123
+
+*  to log in preview website here is an owner username & password:
+*  username:mona
+*  password:12345
